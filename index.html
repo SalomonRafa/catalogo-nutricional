@@ -467,6 +467,8 @@
     @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
       .plans-compare, .mplan, .path-card, .method-card, .plan-card, .value-card, .principle, .timeline-item, .plans-callout, .faq-item { background: rgba(13, 34, 36, .94); }
     }
+  
+    .plans-live { margin-top: 18px; color: var(--white); font-weight: 600; }
   </style>
 </head>
 <body>
@@ -613,9 +615,9 @@
               </tr>
               <tr>
                 <th scope="row">Consultas</th>
-                <td data-plan="Avaliação inicial"><span class="num">1</span><span class="num-label">consulta de 1h40 a 2h + revisão por mensagem em 15 dias</span></td>
-                <td data-plan="Programa de 12 semanas" class="is-featured"><span class="num">4</span><span class="num-label">inicial + 3 consultas, uma a cada 4 semanas</span></td>
-                <td data-plan="Continuidade"><span class="num">1</span><span class="num-label">revisão a cada 6 semanas, mínimo de 3 meses</span></td>
+                <td data-plan="Avaliação inicial"><span class="num">1</span><span class="num-label">consulta de 1h40 a 2h + retorno por videochamada em 15 dias</span></td>
+                <td data-plan="Programa de 12 semanas" class="is-featured"><span class="num">4</span><span class="num-label">consultas: a inicial + 3 retornos, um a cada 4 semanas</span></td>
+                <td data-plan="Continuidade"><span class="num">1</span><span class="num-label">consulta de revisão a cada 6 semanas, mínimo de 3 meses</span></td>
               </tr>
               <tr>
                 <th scope="row">Para quem</th>
@@ -625,15 +627,15 @@
               </tr>
               <tr class="row-example">
                 <th scope="row">Exemplo prático</th>
-                <td data-plan="Avaliação inicial"><span class="tag">Primeiro plano</span><span class="ex-text">Rotina, exames, treino e histórico na mesma conversa. Em 15 dias, ajusto por mensagem o que não encaixou.</span></td>
+                <td data-plan="Avaliação inicial"><span class="tag">Primeiro plano</span><span class="ex-text">Rotina, exames, treino e histórico na mesma conversa. Em 15 dias, numa videochamada, vemos juntos o que funcionou e ajusto o que não encaixou.</span></td>
                 <td data-plan="Programa de 12 semanas" class="is-featured"><span class="tag">Colesterol, glicemia ou treino</span><span class="ex-text">O colesterol costuma ser reavaliado entre 6 e 12 semanas, e a hemoglobina glicada reflete cerca de 3 meses. Doze semanas permitem comparar esses sinais e a composição corporal.</span></td>
                 <td data-plan="Continuidade"><span class="tag">Composição corporal</span><span class="ex-text">Ganhar músculo e perder gordura leva meses. Revisões espaçadas mostram a evolução que a balança esconde.</span></td>
               </tr>
               <tr>
                 <th scope="row">Fecha com</th>
-                <td data-plan="Avaliação inicial">Plano no aplicativo e revisão em 15 dias</td>
+                <td data-plan="Avaliação inicial">Plano no aplicativo e retorno por vídeo em 15 dias</td>
                 <td data-plan="Programa de 12 semanas" class="is-featured">Reavaliação comparativa e plano de continuidade</td>
-                <td data-plan="Continuidade">Plano atualizado a cada revisão</td>
+                <td data-plan="Continuidade">Plano atualizado a cada consulta de revisão</td>
               </tr>
               <tr class="row-price">
                 <th scope="row">Valor</th>
@@ -656,7 +658,7 @@
             <h3>Avaliação inicial completa</h3>
             <p class="mplan-q">Por onde começar?</p>
             <div class="mplan-price"><span class="price"><small>R$</small>390,00</span><span class="num-label">valor total</span></div>
-            <dl><div><dt>Consultas</dt><dd><span class="num">1</span><span class="num-label">consulta de 1h40 a 2h + revisão por mensagem em 15 dias</span></dd></div><div><dt>Para quem</dt><dd>Quem quer um ponto de partida claro e um plano para começar</dd></div><div><dt>Exemplo prático</dt><dd><span class="tag">Primeiro plano</span><span class="ex-text">Rotina, exames, treino e histórico na mesma conversa. Em 15 dias, ajusto por mensagem o que não encaixou.</span></dd></div><div><dt>Fecha com</dt><dd>Plano no aplicativo e revisão em 15 dias</dd></div></dl>
+            <dl><div><dt>Consultas</dt><dd><span class="num">1</span><span class="num-label">consulta de 1h40 a 2h + retorno por videochamada em 15 dias</span></dd></div><div><dt>Para quem</dt><dd>Quem quer um ponto de partida claro e um plano para começar</dd></div><div><dt>Exemplo prático</dt><dd><span class="tag">Primeiro plano</span><span class="ex-text">Rotina, exames, treino e histórico na mesma conversa. Em 15 dias, numa videochamada, vemos juntos o que funcionou e ajusto o que não encaixou.</span></dd></div><div><dt>Fecha com</dt><dd>Plano no aplicativo e retorno por vídeo em 15 dias</dd></div></dl>
             <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5561995662828?text=Ol%C3%A1%2C%20Rafael.%20Quero%20conversar%20sobre%20a%20avalia%C3%A7%C3%A3o%20inicial.%0AModalidade%3A%20on-line%20ou%20presencial.">Conversar sobre a avaliação</a>
           </article>
           <article class="mplan is-featured">
@@ -664,7 +666,7 @@
             <h3>Programa</h3>
             <p class="mplan-q">Funciona nas semanas difíceis e dá para ver a evolução?</p>
             <div class="mplan-price"><span class="price"><small>R$</small>1.090,00</span><span class="num-label">valor total, avaliação incluída; cerca de R$ 91 por semana</span></div>
-            <dl><div><dt>Consultas</dt><dd><span class="num">4</span><span class="num-label">inicial + 3 consultas, uma a cada 4 semanas</span></dd></div><div><dt>Para quem</dt><dd>Quem quer evoluir na composição corporal com treino ou cuidar da saúde metabólica</dd></div><div><dt>Exemplo prático</dt><dd><span class="tag">Colesterol, glicemia ou treino</span><span class="ex-text">O colesterol costuma ser reavaliado entre 6 e 12 semanas, e a hemoglobina glicada reflete cerca de 3 meses. Doze semanas permitem comparar esses sinais e a composição corporal.</span></dd></div><div><dt>Fecha com</dt><dd>Reavaliação comparativa e plano de continuidade</dd></div></dl>
+            <dl><div><dt>Consultas</dt><dd><span class="num">4</span><span class="num-label">consultas: a inicial + 3 retornos, um a cada 4 semanas</span></dd></div><div><dt>Para quem</dt><dd>Quem quer evoluir na composição corporal com treino ou cuidar da saúde metabólica</dd></div><div><dt>Exemplo prático</dt><dd><span class="tag">Colesterol, glicemia ou treino</span><span class="ex-text">O colesterol costuma ser reavaliado entre 6 e 12 semanas, e a hemoglobina glicada reflete cerca de 3 meses. Doze semanas permitem comparar esses sinais e a composição corporal.</span></dd></div><div><dt>Fecha com</dt><dd>Reavaliação comparativa e plano de continuidade</dd></div></dl>
             <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5561995662828?text=Ol%C3%A1%2C%20Rafael.%20Quero%20conversar%20sobre%20o%20programa%20de%2012%20semanas.%0AModalidade%3A%20on-line%20ou%20presencial.">Conversar sobre o programa</a>
           </article>
           <article class="mplan">
@@ -672,10 +674,11 @@
             <h3>Continuidade</h3>
             <p class="mplan-q">Consigo manter com menos acompanhamento?</p>
             <div class="mplan-price"><span class="price"><small>R$</small>220,00</span><span class="num-label">por mês, mínimo de 3 meses</span></div>
-            <dl><div><dt>Consultas</dt><dd><span class="num">1</span><span class="num-label">revisão a cada 6 semanas, mínimo de 3 meses</span></dd></div><div><dt>Para quem</dt><dd>Quem concluiu o programa e quer manter o que construiu. Até você se sentir seguro para seguir sozinho.</dd></div><div><dt>Exemplo prático</dt><dd><span class="tag">Composição corporal</span><span class="ex-text">Ganhar músculo e perder gordura leva meses. Revisões espaçadas mostram a evolução que a balança esconde.</span></dd></div><div><dt>Fecha com</dt><dd>Plano atualizado a cada revisão</dd></div></dl>
+            <dl><div><dt>Consultas</dt><dd><span class="num">1</span><span class="num-label">consulta de revisão a cada 6 semanas, mínimo de 3 meses</span></dd></div><div><dt>Para quem</dt><dd>Quem concluiu o programa e quer manter o que construiu. Até você se sentir seguro para seguir sozinho.</dd></div><div><dt>Exemplo prático</dt><dd><span class="tag">Composição corporal</span><span class="ex-text">Ganhar músculo e perder gordura leva meses. Revisões espaçadas mostram a evolução que a balança esconde.</span></dd></div><div><dt>Fecha com</dt><dd>Plano atualizado a cada consulta de revisão</dd></div></dl>
             <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5561995662828?text=Ol%C3%A1%2C%20Rafael.%20Quero%20conversar%20sobre%20a%20continuidade%20do%20acompanhamento.%0AModalidade%3A%20on-line%20ou%20presencial.">Conversar sobre a continuidade</a>
           </article>
         </div>
+        <p class="plans-live">Todas as consultas e retornos acontecem ao vivo, presencialmente ou por videochamada. É nesse encontro que avalio a sua evolução e ajusto o plano.</p>
         <div class="plans-callout"><p class="plans-note">Quem fez a avaliação e entra no programa em até 15 dias <strong>paga só a diferença</strong>. Os valores são corrigidos <strong>uma vez por ano, em fevereiro, pelo IPCA</strong>, com aviso prévio.</p>
         <p class="plans-note">O programa tem dois focos com a mesma estrutura: composição corporal com treino e saúde metabólica, inclusive para quem usa medicamento para controle de peso, com dose e indicação <strong>sempre a cargo do médico prescritor</strong>.</p></div>
         <details class="plans-details">
@@ -689,7 +692,7 @@
             <dl class="plan-details">
               <div><dt>Consulta</dt><dd>1 consulta de 1h40 a 2h, on-line ou presencial.</dd></div>
               <div><dt>Você recebe</dt><dd>Plano no aplicativo e composição corporal quando indicada.</dd></div>
-              <div><dt>Depois</dt><dd>Revisão por mensagem em 15 dias.</dd></div>
+              <div><dt>Depois</dt><dd>Retorno por videochamada em 15 dias.</dd></div>
             </dl>
             <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5561995662828?text=Ol%C3%A1%2C%20Rafael.%20Quero%20conversar%20sobre%20a%20avalia%C3%A7%C3%A3o%20inicial.%0AModalidade%3A%20on-line%20ou%20presencial.">Conversar sobre a avaliação</a>
           </article>
